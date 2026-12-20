@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+AlgorithmType: FileList
+Name: SHA3 FIPS 202 collection
+Test: TestVectors/sha3_224_fips_202.txt
+Test: TestVectors/sha3_256_fips_202.txt
+Test: TestVectors/sha3_384_fips_202.txt
+Test: TestVectors/sha3_512_fips_202.txt

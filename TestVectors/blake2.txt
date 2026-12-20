@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+AlgorithmType: FileList
+Name: blake2.txt collection
+Test: TestVectors/blake2s.txt
+Test: TestVectors/blake2b.txt

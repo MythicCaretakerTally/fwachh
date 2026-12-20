@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+AlgorithmType: FileList
+Name: SHA1 FIPS 180 collection
+Test: TestVectors/sha1_160_fips_180.txt
